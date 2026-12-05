@@ -1,0 +1,6 @@
+{
+  "name": "Thử thách tiếng Anh – 60 câu",
+  "description": "Bài luyện tập tiếng Anh gồm 60 câu trắc nghiệm nhiều chủ đề.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
